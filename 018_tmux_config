@@ -30,3 +30,9 @@ bind-key -n C-d detach
 # Then hit Ctrl+X + [ to enter copy mode. Then hit Space followed by whatever vi movement keys to make a selection. 
 # Then, instead of hitting Enter, hit y and the selection will be copied to the clipboard.
 bind -T copy-mode-vi y send-keys -X copy-pipe-and-cancel 'xclip -in -selection clipboard
+
+# Update on December 9th, 2026 a weird right-click-pane showed up
+set -g mouse on
+unbind-key -n MouseDown3Pane
+unbind-key -n MouseDown3Status
+unbind-key -n MouseDown3StatusLeft
